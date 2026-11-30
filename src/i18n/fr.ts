@@ -150,7 +150,7 @@ export const fr: Messages = {
                 'Connexion par lien magique, Google et GitHub',
                 'Articles, changelog et roadmap publique avec votes',
                 'Pages marketing, pages légales, SEO et liste d’attente',
-                'Anglais et français, avec la langue enregistrée sur le compte',
+                'Anglais, français et espagnol, avec la langue enregistrée sur le compte',
             ],
         },
         teams: {
@@ -158,9 +158,11 @@ export const fr: Messages = {
             tagline: 'Pour les produits vendus à des équipes et à des organisations.',
             priceNote: 'paiement unique, HT',
             features: [
-                'Tout le contenu de Free',
-                'Équipes et multi-tenant',
-                'Liste complète des fonctionnalités publiée après la sortie de Pro',
+                'Tout le contenu de Pro, adapté aux équipes',
+                'Équipes avec membres, invitations et rôles Owner, Admin et Member',
+                'Une URL par équipe, et des utilisateurs membres de plusieurs équipes',
+                'Facturation au siège, payée par l’équipe',
+                'Administration : les équipes, leurs membres et leur abonnement',
             ],
         },
         includedTitle: 'Inclus dans Pro et Teams',
@@ -169,7 +171,6 @@ export const fr: Messages = {
             'Mises à jour à vie : l’accès à toutes les versions à venir',
             'Accès en lecture au dépôt GitHub privé et à ses Discussions',
         ],
-        bundle: 'Pro et Teams ensemble : {price}, paiement unique, HT.',
     },
     delivery: {
         title: 'Du paiement au code en quelques secondes',
@@ -220,7 +221,7 @@ export const fr: Messages = {
             },
             {
                 question: 'Puis-je faire passer un projet de Free à Pro ?',
-                answer: 'Non. Les trois éditions sont des bases de code indépendantes : Pro et Teams partent chacun d’une copie de Free, puis évoluent seuls. Un projet reste sur l’édition dont il est parti. Utilisez Free pour juger le code, puis démarrez votre produit sur l’édition dont il a besoin.',
+                answer: 'Non. Les trois éditions sont des bases de code indépendantes : Pro part d’une copie de Free, Teams d’une copie de Pro, puis chacune évolue seule. Un projet reste sur l’édition dont il est parti. Utilisez Free pour juger le code, puis démarrez votre produit sur l’édition dont il a besoin.',
             },
             {
                 question: 'Comment recevoir les mises à jour ?',

@@ -4,7 +4,7 @@ export const site = {
     name: 'Taneship',
     repositoryUrl: 'https://github.com/taneship/taneship',
     /** Prices in euros, excluding VAT. */
-    prices: { pro: 199, teams: 229, bundle: 249 },
+    prices: { pro: 199, teams: 249 },
     /** The date the comparison with Laravel's official starter kit was made. */
     comparedOn: new Date('2026-09-28'),
     /** Laravel's official React starter kit, and the commit of its main branch the comparison read. */
