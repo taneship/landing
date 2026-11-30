@@ -147,7 +147,7 @@ export const en = {
                 'Sign-in by magic link, Google and GitHub',
                 'Articles, changelog and public roadmap with votes',
                 'Marketing pages, legal pages, SEO and waitlist',
-                'English and French, with the language stored on the account',
+                'English, French and Spanish, with the language stored on the account',
             ],
         },
         teams: {
@@ -155,9 +155,11 @@ export const en = {
             tagline: 'For products sold to teams and organizations.',
             priceNote: 'one-time payment, excl. VAT',
             features: [
-                'Everything in Free',
-                'Teams and multi-tenancy',
-                'Full feature list published after the release of Pro',
+                'Everything in Pro, adapted to teams',
+                'Teams with members, invitations and Owner, Admin and Member roles',
+                'One URL per team, and users who belong to several teams',
+                'Billing per seat, paid by the team',
+                'Admin panel: teams, their members and their subscription',
             ],
         },
         includedTitle: 'Included in Pro and Teams',
@@ -166,7 +168,6 @@ export const en = {
             'Lifetime updates: access to every future release',
             'Read access to the private GitHub repository and its Discussions',
         ],
-        bundle: 'Pro and Teams together: {price}, one-time payment, excl. VAT.',
     },
     delivery: {
         title: 'From payment to code in seconds',
@@ -217,7 +218,7 @@ export const en = {
             },
             {
                 question: 'Can I move a project from Free to Pro?',
-                answer: 'No. The three editions are independent codebases: Pro and Teams each start from a copy of Free, then evolve on their own. A project stays on the edition it was created from. Use Free to judge the code, then start your product on the edition it needs.',
+                answer: 'No. The three editions are independent codebases: Pro starts from a copy of Free, Teams from a copy of Pro, then each evolves on its own. A project stays on the edition it was created from. Use Free to judge the code, then start your product on the edition it needs.',
             },
             {
                 question: 'How do I receive updates?',
